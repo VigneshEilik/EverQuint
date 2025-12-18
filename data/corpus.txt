@@ -1,0 +1,9 @@
+Artificial Intelligence is transforming industries by enabling automation and data-driven decision making.
+
+Machine Learning is a subset of AI that focuses on algorithms learning from data.
+
+Large Language Models like GPT are capable of reasoning, summarization, and question answering.
+
+Retrieval Augmented Generation improves factual accuracy by grounding LLMs in documents.
+
+Natural Language Processing helps machines understand human language.
